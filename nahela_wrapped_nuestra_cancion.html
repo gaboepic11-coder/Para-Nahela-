@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff4e9">
+<title>Nuestro Wrapped 2026 ❤️</title>
+
+<style>
+:root {
+  --cream: #fff4e9;
+  --purple: #261438;
+  --purple2: #9b6af4;
+  --red: #f52d53;
+  --pink: #f78bd5;
+  --gold: #ffe16b;
+  --white: #ffffff;
+  --gray: #ded9df;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--purple);
+  font-family: Arial, sans-serif;
+}
+
+button {
+  font-family: inherit;
+}
+
+#app {
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow: hidden;
+  position: relative;
+  background:
+    radial-gradient(circle at 90% 5%, #f8d9e5 0, transparent 25%),
+    var(--cream);
+}
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--cream);
+  padding: 20px 20px 12px;
+}
+
+.progress-line {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.back {
+  width: 47px;
+  height: 47px;
+  border: none;
+  border-radius: 50%;
+  background: #eee2df;
+  color: var(--purple);
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.track {
+  flex: 1;
+  height: 10px;
+  background: #ded6d3;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  width: 0;
+  background: var(--red);
+  border-radius: 20px;
+  transition: width .45s ease;
+}
+
+.step-number {
+  font-size: 15px;
+  font-weight: bold;
+  min-width: 35px;
+  text-align: right;
+}
+
+.screen {
+  display: none;
+  padding: 22px 22px 35px;
+  min-height: calc(100dvh - 90px);
+  animation: appear .45s ease;
+}
+
+.screen.active {
+  display: block;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h1 {
+  font-size: clamp(40px, 11vw, 59px);
+  line-height: 1.06;
+  letter-spacing: -2px;
+  margin: 20px 0 28px;
+  font-weight: 800;
+}
+
+h2 {
+  font-size: 25px;
+  margin: 18px 0 10px;
+}
+
+p {
+  line-height: 1.65;
+  color: #65566b;
+  font-size: 15px;
+}
+
+.italic {
+  color: var(--red);
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: normal;
+}
+
+.eyebrow {
+  color: #8d638b;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.hero-card {
+  width: min(270px, 80%);
+  height: 370px;
+  margin: 20px auto 42px;
+  border-radius: 25px;
+  background: var(--red);
+  color: var(--purple);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  padding: 22px;
+  box-shadow: 0 15px 30px #32133b30;
+  text-align: center;
+  transform: rotate(-1deg);
+}
+
+.hero-card img {
+  width: 175px;
+  height: 155px;
+  object-fit: cover;
+  border: 8px solid #fff4e9;
+  transform: rotate(3deg);
+  box-shadow: 0 8px 15px #0002;
+}
+
+.hero-card h2 {
+  font-size: 30px;
+}
+
+.year {
+  font-size: 35px;
+  font-weight: 900;
+}
+
+.big-button {
+  display: block;
+  width: 100%;
+  padding: 19px;
+  border: none;
+  border-radius: 50px;
+  background: var(--red);
+  color: var(--purple);
+  font-size: 21px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 12px 25px #f52d5330;
+  margin-top: 30px;
+  transition: transform .2s;
+}
+
+.big-button:active {
+  transform: scale(.97);
+}
+
+.subtle {
+  text-align: center;
+  color: #76677a;
+  font-size: 13px;
+}
+
+.photo-main {
+  width: 100%;
+  height: 260px;
+  border-radius: 25px;
+  object-fit: cover;
+  display: block;
+  background: #e8d8e9;
+}
+
+.photo-list {
+  display: grid;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.photo-card {
+  background: white;
+  padding: 12px;
+  border: 2px solid var(--gray);
+  border-radius: 22px;
+  box-shadow: 0 6px 15px #30143a0b;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+  background: #e9d8e9;
+}
+
+.photo-card h3 {
+  margin: 15px 5px 5px;
+  font-size: 20px;
+}
+
+.photo-card .date {
+  margin: 0 5px;
+  font-size: 12px;
+  color: #9b6b93;
+  font-weight: bold;
+}
+
+.photo-card p {
+  margin: 8px 5px 12px;
+}
+
+.music-card {
+  width: min(100%, 340px);
+  margin: 25px auto;
+  padding: 28px 22px;
+  border-radius: 28px;
+  background: var(--purple2);
+  text-align: center;
+  box-shadow: 0 15px 30px #351b5030;
+}
+
+.record {
+  height: 155px;
+  width: 155px;
+  margin: 5px auto 22px;
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    circle,
+    #24152f 0 3px,
+    #4c345b 4px 6px
+  );
+  border: 5px solid #24152f;
+  display: grid;
+  place-items: center;
+  color: var(--gold);
+  font-size: 40px;
+}
+
+.record.playing {
+  animation: spin 5s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.music-card h2 {
+  color: white;
+}
+
+.music-card p {
+  color: #f9e9ff;
+}
+
+.music-button {
+  border: 2px solid white;
+  background: white;
+  color: var(--purple);
+  padding: 13px 22px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.stat-card {
+  background: var(--pink);
+  width: min(270px, 85%);
+  min-height: 370px;
+  margin: 25px auto;
+  border-radius: 25px;
+  padding: 25px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 15px 30px #30143a25;
+  text-align: center;
+}
+
+.heart-stat {
+  font-size: 115px;
+  line-height: 1.4;
+  color: var(--red);
+  text-shadow:
+    3px 3px 0 white,
+    -3px -3px 0 white,
+    3px -3px 0 white,
+    -3px 3px 0 white;
+  position: relative;
+}
+
+.heart-stat span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--purple);
+  font-size: 39px;
+  text-shadow: none;
+}
+
+.counter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+
+.counter-box {
+  background: white;
+  border: 2px solid var(--gray);
+  border-radius: 18px;
+  padding: 18px 5px;
+  text-align: center;
+}
+
+.counter-box strong {
+  display: block;
+  font-size: 27px;
+  color: var(--purple);
+}
+
+.counter-box span {
+  color: #8b758e;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.yellow-box {
+  background: var(--gold);
+  border-radius: 22px;
+  padding: 20px;
+  margin-top: 18px;
+  line-height: 1.7;
+}
+
+.yellow-box strong {
+  font-size: 27px;
+}
+
+.award-choice {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: var(--purple);
+  cursor: pointer;
+  transition: transform .2s, border-color .2s, background .2s;
+}
+.award-choice:active { transform: scale(.98); }
+.award-choice.selected {
+  border-color: var(--red);
+  background: #fff0f4;
+  box-shadow: 0 0 0 3px #f52d5320;
+}
+.choice-result {
+  display: none;
+  margin: 22px 0 8px;
+  padding: 24px 12px;
+  text-align: center;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #ffe0ed, #fff4e9, #eadcff);
+  animation: lovePop .55s ease both;
+}
+.choice-result.show { display: block; }
+.choice-result strong {
+  display: block;
+  color: var(--red);
+  font-size: clamp(30px, 9vw, 48px);
+  line-height: 1.1;
+  font-weight: 900;
+  animation: lovePulse .8s ease-in-out infinite alternate;
+}
+.choice-result span { display:block; font-size:34px; margin-top:12px; }
+@keyframes lovePop {
+  0% { opacity:0; transform:scale(.65) rotate(-5deg); }
+  75% { opacity:1; transform:scale(1.08) rotate(2deg); }
+  100% { transform:scale(1) rotate(0); }
+}
+@keyframes lovePulse { to { transform:scale(1.08); } }
+.forever-card {
+  margin: 35px auto;
+  padding: 35px 20px;
+  max-width: 420px;
+  border-radius: 30px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(145deg, #321a49, #9b6af4, #f78bd5);
+  box-shadow: 0 18px 35px #32133b30;
+}
+.forever-symbol { font-size: clamp(75px, 20vw, 110px); line-height:1.2; }
+.forever-card h2 { color:white; font-size: clamp(28px, 8vw, 39px); }
+.forever-card p { color:#fff7ff; }
+
+.award {
+  background: white;
+  border: 2px solid var(--gray);
+  border-radius: 22px;
+  padding: 16px;
+  margin: 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.award .emoji {
+  font-size: 35px;
+}
+
+.award h3 {
+  font-size: 17px;
+  margin: 0 0 5px;
+}
+
+.award p {
+  font-size: 12px;
+  margin: 0;
+}
+
+.calendar {
+  border-radius: 24px;
+  background: white;
+  border: 2px solid var(--gray);
+  padding: 16px;
+  margin-top: 20px;
+}
+
+.calendar-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.calendar-head button {
+  background: #f1e4e5;
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  font-size: 20px;
+  color: var(--purple);
+  cursor: pointer;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+}
+
+.calendar-grid span,
+.calendar-grid button {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: none;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.calendar-grid span {
+  color: #9b7b9a;
+  font-weight: bold;
+}
+
+.calendar-grid button {
+  background: #f8f1f1;
+  color: var(--purple);
+  cursor: pointer;
+}
+
+.calendar-grid button.special {
+  background: var(--red);
+  color: white;
+  font-weight: bold;
+}
+
+.event-box {
+  background: #f4e5ef;
+  border-left: 4px solid var(--red);
+  border-radius: 12px;
+  padding: 15px;
+  margin-top: 15px;
+  color: var(--purple);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.christmas-card {
+  background: linear-gradient(145deg, #39194c, #8c315d);
+  border-radius: 28px;
+  padding: 35px 20px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 15px 30px #30143a25;
+}
+
+.christmas-card h2 {
+  color: var(--gold);
+  font-size: 35px;
+}
+
+.christmas-card p {
+  color: #ffe8f1;
+}
+
+.letter-envelope {
+  font-size: 90px;
+  text-align: center;
+  cursor: pointer;
+  animation: float 2.5s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(-9px); }
+}
+
+.letter-paper {
+  background: #fffaf1;
+  color: #49233e;
+  border: 1px solid #e9c9a4;
+  border-radius: 12px;
+  padding: 22px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  box-shadow: 0 10px 25px #30143a15;
+}
+
+.snow {
+  position: fixed;
+  top: -15px;
+  z-index: 50;
+  pointer-events: none;
+  color: white;
+  animation: snow-fall linear forwards;
+}
+
+@keyframes snow-fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: .1;
+  }
+}
+
+@media(min-width: 700px) {
+  .screen {
+    max-width: 650px;
+    margin: auto;
+  }
+
+  .photo-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="app">
+
+  <header class="top">
+    <div class="progress-line">
+      <button class="back" id="backButton" onclick="previous()">←</button>
+      <div class="track">
+        <div class="fill" id="progressFill"></div>
+      </div>
+      <div class="step-number" id="stepNumber">1/8</div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PANTALLA 1: PORTADA -->
+    <section class="screen active">
+
+      <div class="hero-card">
+        <div class="eyebrow">Una edición especial</div>
+        <h2>Mi año<br>contigo</h2>
+        <img src="imagenes/portada.jpg" alt="Nuestra portada">
+        <div class="year">2026</div>
+        <div>❤️ ✨ 🎄</div>
+      </div>
+
+      <h1>Nuestro <span class="italic">Wrapped</span></h1>
+
+      <p>
+        Un pequeño recorrido por nuestros momentos,
+        nuestras canciones y todo lo que hemos vivido juntos.
+      </p>
+
+      <p class="eyebrow">24 · 12 · 2026</p>
+
+      <button class="big-button" onclick="next()">
+        Comenzar ❤️
+      </button>
+
+    </section>
+
+
+    <!-- PANTALLA 2: FOTOS -->
+    <section class="screen">
+
+      <div class="eyebrow">Capítulo 01 · Nuestros recuerdos</div>
+
+      <h1>Nuestras <span class="italic">fotos</span></h1>
+
+      <h2>La portada</h2>
+
+      <img class="photo-main"
+           src="imagenes/portada.jpg"
+           alt="Nuestra foto de portada">
+
+      <h2>Nuestros mejores momentos</h2>
+
+      <div class="photo-list">
+
+        <article class="photo-card">
+          <img src="imagenes/foto1.jpg" alt="Recuerdo uno">
+          <h3 id="title1">Nuestro primer recuerdo</h3>
+          <div class="date" id="date1">Fecha por añadir</div>
+          <p id="description1">
+            Aquí irá una pequeña descripción de este momento.
+          </p>
+        </article>
+
+        <article class="photo-card">
+          <img src="imagenes/foto2.jpg" alt="Recuerdo dos">
+          <h3 id="title2">Un día especial</h3>
+          <div class="date" id="date2">Fecha por añadir</div>
+          <p id="description2">
+            Aquí irá una pequeña descripción de este momento.
+          </p>
+        </article>
+
+        <article class="photo-card">
+          <img src="imagenes/foto3.jpg" alt="Recuerdo tres">
+          <h3 id="title3">Un recuerdo bonito</h3>
+          <div class="date" id="date3">Fecha por añadir</div>
+          <p id="description3">
+            Aquí irá una pequeña descripción de este momento.
+          </p>
+        </article>
+
+        <article class="photo-card">
+          <img src="imagenes/foto4.jpg" alt="Recuerdo cuatro">
+          <h3 id="title4">Otro momento juntos</h3>
+          <div class="date" id="date4">Fecha por añadir</div>
+          <p id="description4">
+            Aquí irá una pequeña descripción de este momento.
+          </p>
+        </article>
+
+        <article class="photo-card">
+          <img src="imagenes/foto5.jpg" alt="Recuerdo cinco">
+          <h3 id="title5">Nuestro recuerdo favorito</h3>
+          <div class="date" id="date5">Fecha por añadir</div>
+          <p id="description5">
+            Aquí irá una pequeña descripción de este momento.
+          </p>
+        </article>
+
+      </div>
+
+      <button class="big-button" onclick="next()">Seguir ❤️</button>
+
+    </section>
+
+
+    <!-- PANTALLA 3: CANCIÓN -->
+    <section class="screen">
+
+      <div class="eyebrow">Capítulo 02 · Nuestra banda sonora</div>
+
+      <h1>Nuestra <span class="italic">canción</span></h1>
+
+      <div class="music-card">
+
+        <div class="record" id="record">♫</div>
+
+        <h2 id="songTitle">Casi un Hechizo</h2>
+
+        <p id="songArtist">[Nombre del artista]</p>
+
+        <button class="music-button" onclick="toggleMusic()">
+          ♫ Reproducir canción
+        </button>
+
+        <p id="songReason">
+          Esta canción tiene un lugar especial en nuestra historia.
+        </p>
+
+      </div>
+
+      <audio id="music" loop>
+        <source src="musica/casi_un_hechizo.mp3" type="audio/mpeg">
+      </audio>
+
+      <button class="big-button" onclick="next()">Seguir ❤️</button>
+
+    </section>
+
+
+    <!-- PANTALLA 4: CONTADOR -->
+    <section class="screen">
+
+      <div class="eyebrow">Capítulo 03 · Nuestro tiempo</div>
+
+      <div class="stat-card">
+
+        <p class="eyebrow">Hemos compartido</p>
+
+        <div class="heart-stat">
+          ♥
+          <span id="daysHeart">0</span>
+        </div>
+
+        <h2>días juntos</h2>
+
+        <p>Y cada uno tiene algo especial.</p>
+
+      </div>
+
+      <h1>¿Desde <span class="italic">cuándo?</span></h1>
+
+      <h2>Desde el 24 de junio de 2026</h2>
+
+      <div class="counter-grid">
+
+        <div class="counter-box">
+          <strong id="days">0</strong>
+          <span>DÍAS</span>
+        </div>
+
+        <div class="counter-box">
+          <strong id="hours">0</strong>
+          <span>HORAS</span>
+        </div>
+
+        <div class="counter-box">
+          <strong id="minutes">0</strong>
+          <span>MINUTOS</span>
+        </div>
+
+        <div class="counter-box">
+          <strong id="seconds">0</strong>
+          <span>SEGUNDOS</span>
+        </div>
+
+      </div>
+
+      <div class="yellow-box">
+        <strong id="totalDays">0</strong> días juntos.<br>
+        <strong id="totalHours">0</strong> horas compartidas.
+      </div>
+
+      <button class="big-button" onclick="next()">Seguir ❤️</button>
+
+    </section>
+
+
+    <!-- PANTALLA 5: LOGROS -->
+    <section class="screen">
+
+      <div class="eyebrow">Capítulo 04 · Premios de nuestro año</div>
+
+      <h1>Somos <span class="italic">así</span></h1>
+
+      <button type="button" class="award award-choice" onclick="chooseUs(this)">
+        <div class="emoji">🛋️</div>
+        <div>
+          <h3>Los de sofá y manta</h3>
+          <p>Nuestro plan perfecto: tranquilidad y compañía.</p>
+        </div>
+      </button>
+
+      <button type="button" class="award award-choice" onclick="chooseUs(this)">
+        <div class="emoji">🧭</div>
+        <div>
+          <h3>Los exploradores</h3>
+          <p>Siempre hay un lugar nuevo por descubrir.</p>
+        </div>
+      </button>
+
+      <button type="button" class="award award-choice" onclick="chooseUs(this)">
+        <div class="emoji">🍕</div>
+        <div>
+          <h3>Los foodies</h3>
+          <p>Porque compartir algo rico también es un recuerdo.</p>
+        </div>
+      </button>
+
+      <button type="button" class="award award-choice" onclick="chooseUs(this)">
+        <div class="emoji">😂</div>
+        <div>
+          <h3>Los que no paran de reír</h3>
+          <p>Por todas esas risas que hacen especial cualquier día.</p>
+        </div>
+      </button>
+
+      <button type="button" class="award award-choice" onclick="chooseUs(this)">
+        <div class="emoji">💜</div>
+        <div>
+          <h3>Los inseparables</h3>
+          <p>Dos personas que disfrutan compartir su tiempo.</p>
+        </div>
+      </button>
+
+      <button type="button" class="award award-choice" onclick="chooseUs(this)">
+        <div class="emoji">🎁</div>
+        <div>
+          <h3>Los de los detalles</h3>
+          <p>Los pequeños regalos también guardan grandes recuerdos.</p>
+        </div>
+      </button>
+
+      <div class="choice-result" id="choiceResult" aria-live="polite">
+        <strong>TE AMOOOOOOOO</strong>
+        <span>💗💗💗✨♾️</span>
+      </div>
+
+      <p class="subtle">Elige el que más nos represente 🤍</p>
+      <button class="big-button" onclick="next()">Seguir ❤️</button>
+
+    </section>
+
+
+    <!-- PANTALLA 6: CALENDARIO -->
+    <section class="screen">
+
+      <div class="eyebrow">Capítulo 05 · Fechas que importan</div>
+
+      <h1>Nuestro <span class="italic">calendario</span></h1>
+
+      <p>
+        Algunos días se quedan guardados para siempre.
+        Toca una fecha marcada para recordar qué pasó.
+      </p>
+
+      <div class="calendar">
+
+        <div class="calendar-head">
+          <button onclick="changeMonth(-1)">‹</button>
+          <strong id="monthName">Junio 2026</strong>
+          <button onclick="changeMonth(1)">›</button>
+        </div>
+
+        <div class="calendar-grid" id="calendarGrid"></div>
+
+      </div>
+
+      <div class="event-box" id="eventInfo">
+        ❤️ Selecciona un día especial.
+      </div>
+
+      <button class="big-button" onclick="next()">Seguir ❤️</button>
+
+    </section>
+
+
+    <!-- PANTALLA 7: PARA TODA LA VIDA -->
+    <section class="screen">
+      <div class="eyebrow">Y esto apenas comienza...</div>
+      <div class="forever-card">
+        <div class="forever-symbol">🤍♾️</div>
+        <h2>Que siga nuestra historia...</h2>
+        <p>Que vengan más meses, más aventuras, más risas y muchísimos recuerdos.</p>
+        <h2>Por toda la vida juntos 🤍</h2>
+      </div>
+      <button class="big-button" onclick="next()">Y que siga... ✨</button>
+    </section>
+
+
+    <!-- PANTALLA 8: NAVIDAD -->
+    <section class="screen">
+
+      <div class="eyebrow">24 · Diciembre · 2026</div>
+
+      <div class="christmas-card">
+
+        <div style="font-size:65px">🎄</div>
+
+        <h2>Merry Christmas</h2>
+
+        <p>Una Navidad para recordar.</p>
+
+        <div style="font-size:35px;margin:20px">
+          ❄️ 🎁 ✨
+        </div>
+
+        <h2>6 meses juntos</h2>
+
+        <p>
+          Seis meses de una historia que sigue escribiendo
+          nuevos capítulos.
+        </p>
+
+        <div style="font-size:40px">❤️</div>
+
+      </div>
+
+      <button class="big-button" onclick="next()">Descubrir mi regalo 💌</button>
+
+    </section>
+
+
+    <!-- PANTALLA 9: CARTA -->
+    <section class="screen">
+
+      <div class="eyebrow">El último regalo</div>
+
+      <h1>Para ti, <span class="italic">Nahela</span></h1>
+
+      <p>Hay algo que quiero dejarte en este Wrapped...</p>
+
+      <div class="letter-envelope" onclick="openLetter()">
+        💌
+      </div>
+
+      <p class="subtle">Toca el sobre para abrir tu carta.</p>
+
+      <div class="letter-paper" id="letterPaper" hidden>
+Mi amor Nahela mi niña hermosa la mejor de todas gracias por hacerme muy feliz en estos 6 meses medio año ya y quiero que sean varios dias, meses, años a tu lado porque eres la razon de mi vida la mejor de todas mi nila hermosa bella mi bb.
+Desde que empezamos juntos soy un bb mas soy tu bb y siempre estoy con mis ocurrencias y perdon pero es que mi corazoncito esta locamente enamorado de ti amor TE AMOOOOOOOO SIEMPRE TE AMARE toda mi vida amor para mi eres la mejor de todas una gran persona nunca cambien eres UNICA.
+Mi amoshito gracias por todo eres la mejor espero que te haya gustado y recuerda que siempre seremos TU Y YO SIEMPRE mi amor, te cuidare, te protegere, te amare ERES MI VIDA ENTERA siempre estare a tu lado porque quiero pasar mi vida contigo MI ESPOSHITA.
+Feliz Navidad y Feliz Aniversario mi amor, mi vida, mi corazon, mi alma, mi felicidad, mi presente, mi futuro.....
+¡TE AMOOOOOOOOOOOO MUCHISIMO SIEMPRE TE AMARE CON TODO MI CORAZON TE AMOOOOOOOO INFINITAMENTE MI ESPOSHITA!.
+
+Con amor,
+tu bb tikito ❤️
+      </div>
+
+      <div style="text-align:center;margin-top:25px">
+        <div style="font-size:35px">🎄 ❤️ ✨</div>
+        <p class="eyebrow">Fin de nuestro Wrapped 2026</p>
+      </div>
+
+      <button class="big-button" onclick="restart()">
+        Volver a empezar ↻
+      </button>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script>
+
+/* ==================================
+   PERSONALIZA TUS FOTOGRAFÍAS
+================================== */
+
+const photos = [
+  {
+    title: "Nuestro primer recuerdo",
+    date: "Septiembre 2026",
+    description: "Cuando nos regresabamos juntos era lo mejor, por todo el cariñito y amor que nos damos🤍💗."
+  },
+  {
+    title: "Un día especial",
+    date: "Junio 2026",
+    description: "Desde que te vi asi me enamore locamente de ti, eres la mejor LA MAS HERMOSA del universo🤍💗."
+  },
+  {
+    title: "Una aventura juntos",
+    date: "Septiembre 2026",
+    description: "Ese momento fue muy lindo amor, los beshos estar juntos, ya quiero besarte como esa vez🤍💗."
+  },
+  {
+    title: "Un recuerdo inolvidable",
+    date: "Septiembre 2026",
+    description: "Cuando estabamos besandonos y aparecio EPAAA EPAA, jajajaj fue lo mejor quiero besarte mi amor🤍💗."
+  },
+  {
+    title: "Mi favorito",
+    date: "Octubre 2026",
+    description: "Mi amor eres muy hermosa la mas hermosa de todas nunca lo olvides eres la MEJOR🤍💗."
+  }
+];
+
+/* ==================================
+   CANCIÓN
+================================== */
+
+const song = {
+  title: "Casi un Hechizo",
+  artist: "Jerry Rivera",
+  reason: "Cuando escucho la cancion, me acuerdo de todos los besos y principalmente el primero de muchos mi amor🤍💗."
+};
+
+/* ==================================
+   FECHAS ESPECIALES
+================================== */
+
+const events = {
+  "2026-06-24": "🤍 El mejor día del mundo 🤍",
+  "2026-07-24": "El primer mes, la mejor pizza🍕",
+  "2026-08-24": "2do mes y Nico a nuestras vidas🤍",
+  "2026-09-24": "3er mes, y muchas cartas y flores🌻",
+  "2026-10-24": "4to mes y muchoooo amor🤍💗",
+  "2026-11-24": "5to mes y con Nico y Liam🤍♾",
+  "2026-12-24": "🎄 Navidad y nuestro sexto mes juntos. 🤍"
+};
+
+/* ==================================
+   NAVEGACIÓN
+================================== */
+
+const screens = [...document.querySelectorAll(".screen")];
+let current = 0;
+
+function showScreen(index) {
+  current = Math.max(0, Math.min(index, screens.length - 1));
+
+  screens.forEach((screen, i) => {
+    screen.classList.toggle("active", i === current);
+  });
+
+  document.getElementById("progressFill").style.width =
+    ((current + 1) / screens.length * 100) + "%";
+
+  document.getElementById("stepNumber").textContent =
+    (current + 1) + "/" + screens.length;
+
+  document.getElementById("backButton").style.visibility =
+    current === 0 ? "hidden" : "visible";
+
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function next() {
+  if (current < screens.length - 1) {
+    showScreen(current + 1);
+  }
+}
+
+function previous() {
+  if (current > 0) {
+    showScreen(current - 1);
+  }
+}
+
+function restart() {
+  showScreen(0);
+}
+
+showScreen(0);
+
+function chooseUs(button) {
+  document.querySelectorAll(".award-choice").forEach(card => {
+    card.classList.remove("selected");
+  });
+  button.classList.add("selected");
+  const result = document.getElementById("choiceResult");
+  result.classList.remove("show");
+  void result.offsetWidth;
+  result.classList.add("show");
+}
+
+/* ==================================
+   CARGAR LOS DATOS DE LAS FOTOS
+================================== */
+
+photos.forEach((photo, i) => {
+  document.getElementById("title" + (i + 1)).textContent = photo.title;
+  document.getElementById("date" + (i + 1)).textContent = photo.date;
+  document.getElementById("description" + (i + 1)).textContent =
+    photo.description;
+});
+
+document.getElementById("songTitle").textContent = song.title;
+document.getElementById("songArtist").textContent = song.artist;
+document.getElementById("songReason").textContent = song.reason;
+
+/* ==================================
+   REPRODUCTOR
+================================== */
+
+const music = document.getElementById("music");
+
+async function toggleMusic() {
+  const button = document.querySelector(".music-button");
+  const record = document.getElementById("record");
+
+  if (music.paused) {
+    try {
+      await music.play();
+      button.textContent = "Ⅱ Pausar canción";
+      record.classList.add("playing");
+    } catch (error) {
+      alert("No se pudo reproducir. Revisa el archivo MP3.");
+    }
+  } else {
+    music.pause();
+    button.textContent = "♫ Reproducir canción";
+    record.classList.remove("playing");
+  }
+}
+
+/* ==================================
+   CONTADOR DESDE EL 24 DE JUNIO
+================================== */
+
+const startDate = new Date(2026, 5, 24, 0, 0, 0);
+
+function updateCounter() {
+  const now = new Date();
+  const elapsed = Math.max(0, now - startDate);
+
+  const totalSeconds = Math.floor(elapsed / 1000);
+  const days = Math.floor(totalSeconds / 86400);
+  const hours = Math.floor((totalSeconds % 86400) / 3600);
+  const minutes = Math.floor((totalSeconds % 3600) / 60);
+  const seconds = totalSeconds % 60;
+
+  document.getElementById("days").textContent = days;
+  document.getElementById("daysHeart").textContent = days;
+  document.getElementById("hours").textContent = hours;
+  document.getElementById("minutes").textContent = minutes;
+  document.getElementById("seconds").textContent = seconds;
+
+  document.getElementById("totalDays").textContent = days;
+  document.getElementById("totalHours").textContent =
+    Math.floor(totalSeconds / 3600);
+}
+
+updateCounter();
+setInterval(updateCounter, 1000);
+
+/* ==================================
+   CALENDARIO
+================================== */
+
+let year = 2026;
+let month = 5;
+
+const months = [
+  "Enero", "Febrero", "Marzo", "Abril",
+  "Mayo", "Junio", "Julio", "Agosto",
+  "Septiembre", "Octubre", "Noviembre", "Diciembre"
+];
+
+function renderCalendar() {
+  const grid = document.getElementById("calendarGrid");
+  grid.innerHTML = "";
+
+  document.getElementById("monthName").textContent =
+    months[month] + " " + year;
+
+  ["D", "L", "M", "M", "J", "V", "S"].forEach(day => {
+    const label = document.createElement("span");
+    label.textContent = day;
+    grid.appendChild(label);
+  });
+
+  const firstDay = new Date(year, month, 1).getDay();
+  const totalDays = new Date(year, month + 1, 0).getDate();
+
+  for (let i = 0; i < firstDay; i++) {
+    grid.appendChild(document.createElement("span"));
+  }
+
+  for (let day = 1; day <= totalDays; day++) {
+    const button = document.createElement("button");
+    button.textContent = day;
+
+    const key =
+      year + "-" +
+      String(month + 1).padStart(2, "0") + "-" +
+      String(day).padStart(2, "0");
+
+    if (events[key]) {
+      button.classList.add("special");
+    }
+
+    button.addEventListener("click", () => {
+      document.getElementById("eventInfo").textContent =
+        events[key] || "Todavía no hay un recuerdo añadido para este día. ✨";
+    });
+
+    grid.appendChild(button);
+  }
+}
+
+function changeMonth(direction) {
+  month += direction;
+  if (month < 5) { month = 5; year = 2026; }
+  if (month > 11) { month = 11; year = 2026; }
+  renderCalendar();
+}
+
+renderCalendar();
+
+/* ==================================
+   CARTA FINAL
+================================== */
+
+function openLetter() {
+  document.getElementById("letterPaper").hidden = false;
+}
+
+/* ==================================
+   NIEVE NAVIDEÑA
+================================== */
+
+function createSnow() {
+  const snow = document.createElement("span");
+  snow.className = "snow";
+  snow.textContent = Math.random() > .5 ? "❄" : "✧";
+  snow.style.left = Math.random() * 100 + "vw";
+  snow.style.fontSize = (8 + Math.random() * 12) + "px";
+  snow.style.animationDuration = (5 + Math.random() * 7) + "s";
+
+  document.body.appendChild(snow);
+
+  setTimeout(() => snow.remove(), 12000);
+}
+
+setInterval(createSnow, 500);
+
+</script>
+</body>
+</html>
